@@ -1,1012 +1,792 @@
 {
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
  "summary": {
+  "kit": "2.0.0",
+  "mode": "full",
   "bundles": 64,
-  "pass": 64,
-  "fail": 0,
-  "fail_with_published_explanation": 0,
-  "mode": "quick",
-  "verifier_reexecuted": 54,
-  "verifier_skipped_quick": 10,
-  "verifier_needs_manual_args": 0,
-  "merkle_root_matches_seal": 64,
-  "files_hashed": 957,
-  "wall_seconds": 5.1,
+  "PASS": 62,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 2,
+  "verifiers_run_ok": 62,
+  "ledger": "verified",
   "python": "3.14.4"
  },
  "results": [
   {
    "bundle": "amr-anchored-mission-receipt-2026-11-28",
-   "omega_seal": "OMEGA-000000730",
-   "merkle_root_matches_seal": true,
-   "manifest": "AMR_MANIFEST.json",
-   "files_hashed": 16,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000730",
+   "listing": "AMR_MANIFEST.json",
+   "files_verified": 16,
    "verifier": "verify_amr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "45/45 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.36
-  },
-  {
-   "bundle": "ccm-concurrent-claim-memory-2026-11-29",
-   "omega_seal": "OMEGA-000000868",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 69,
-   "hash_mismatch": [],
-   "verifier": "verify_ccm_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.08
-  },
-  {
-   "bundle": "clr-continual-governed-memory-2026-11-29",
-   "omega_seal": "OMEGA-000000871",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_clr_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "cust-customer-harness-2026-11-29",
-   "omega_seal": "OMEGA-000000859",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_cust_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "verdict CUSTOMER_HARNESS_VERIFIED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.22
-  },
-  {
-   "bundle": "e380m-shared-memory-2026-11-26",
-   "omega_seal": "OMEGA-000000431",
-   "merkle_root_matches_seal": true,
-   "manifest": "E380-M_MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [],
-   "verifier": "verify_e380m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.2
-  },
-  {
-   "bundle": "e381m-shared-memory-missions-2026-11-26",
-   "omega_seal": "OMEGA-000000432",
-   "merkle_root_matches_seal": true,
-   "manifest": "E381M_MANIFEST.json",
-   "files_hashed": 12,
-   "hash_mismatch": [],
-   "verifier": "verify_e381m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "34/34 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
+   "tail": "45/45 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
    "seconds": 0.32
   },
   {
-   "bundle": "e382-memory-equivocation-2026-11-26",
-   "omega_seal": "OMEGA-000000435",
-   "merkle_root_matches_seal": true,
-   "manifest": "E382_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e382_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "1450/1450 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.46
-  },
-  {
-   "bundle": "e382f-federated-memory-2026-11-26",
-   "omega_seal": "OMEGA-000000436",
-   "merkle_root_matches_seal": true,
-   "manifest": "E382F_MANIFEST.json",
-   "files_hashed": 12,
-   "hash_mismatch": [],
-   "verifier": "verify_e382f_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "27/27 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.34
-  },
-  {
-   "bundle": "e382m-writer-quorum-2026-11-26",
-   "omega_seal": "OMEGA-000000433",
-   "merkle_root_matches_seal": true,
-   "manifest": "E382M_MANIFEST.json",
-   "files_hashed": 15,
-   "hash_mismatch": [],
-   "verifier": "verify_e382m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "E382-M offline verification: 753/753 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.57
-  },
-  {
-   "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
-   "omega_seal": "OMEGA-000000438",
-   "merkle_root_matches_seal": true,
-   "manifest": "SHA256SUMS",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_e383_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "22/22 PASS"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.13
-  },
-  {
-   "bundle": "e383m-durable-memory-2026-11-26",
-   "omega_seal": "OMEGA-000000434",
-   "merkle_root_matches_seal": true,
-   "manifest": "E383-M_MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [],
-   "verifier": "verify_e383m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.15
-  },
-  {
-   "bundle": "e384f-durable-federated-memory-2026-11-26",
-   "omega_seal": "OMEGA-000000442",
-   "merkle_root_matches_seal": true,
-   "manifest": "E384F_MANIFEST.json",
-   "files_hashed": 12,
-   "hash_mismatch": [],
-   "verifier": "verify_e384f_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "29/29 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.22
-  },
-  {
-   "bundle": "e384m-effect-intent-2026-11-26",
-   "omega_seal": "OMEGA-000000439",
-   "merkle_root_matches_seal": true,
-   "manifest": "E384-M_MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [],
-   "verifier": "verify_e384m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.2
-  },
-  {
-   "bundle": "e385-anchor-lag-window-2026-11-26",
-   "omega_seal": "OMEGA-000000445",
-   "merkle_root_matches_seal": true,
-   "manifest": "E385_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e385_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "858/858 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.29
-  },
-  {
-   "bundle": "e386f-cross-domain-conflict-2026-11-26",
-   "omega_seal": "OMEGA-000000448",
-   "merkle_root_matches_seal": true,
-   "manifest": "E386F_MANIFEST.json",
-   "files_hashed": 12,
-   "hash_mismatch": [],
-   "verifier": "verify_e386f_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "28/28 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.25
-  },
-  {
-   "bundle": "e387-anchor-quorum-2026-11-26",
-   "omega_seal": "OMEGA-000000451",
-   "merkle_root_matches_seal": true,
-   "manifest": "E387_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e387_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "2502/2502 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.34
-  },
-  {
-   "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
-   "omega_seal": "OMEGA-000000455",
-   "merkle_root_matches_seal": true,
-   "manifest": "E387F_MANIFEST.json",
-   "files_hashed": 12,
-   "hash_mismatch": [],
-   "verifier": "verify_e387f_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "29/29 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.19
-  },
-  {
-   "bundle": "e388-quorum-frontier-2026-11-26",
-   "omega_seal": "OMEGA-000000456",
-   "merkle_root_matches_seal": true,
-   "manifest": "E388_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e388_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "5643/5643 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.46
-  },
-  {
-   "bundle": "e389-correlated-failures-2026-11-26",
-   "omega_seal": "OMEGA-000000463",
-   "merkle_root_matches_seal": true,
-   "manifest": "E389_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e389_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "3156/3156 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.71
-  },
-  {
-   "bundle": "e391m-quorum-sealed-memory-2026-11-26",
-   "omega_seal": "OMEGA-000000437",
-   "merkle_root_matches_seal": true,
-   "manifest": "E391M_MANIFEST.json",
-   "files_hashed": 17,
-   "hash_mismatch": [],
-   "verifier": "verify_e391m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "22/22 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.48
-  },
-  {
-   "bundle": "e392a-disagreement-audit-2026-11-26",
-   "omega_seal": "OMEGA-000000440",
-   "merkle_root_matches_seal": true,
-   "manifest": "E392A_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e392a_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "E392-A offline verification: 986/986 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.79
-  },
-  {
-   "bundle": "e392m-two-host-memory-2026-11-26",
-   "omega_seal": "OMEGA-000000443",
-   "merkle_root_matches_seal": true,
-   "manifest": "E392M_MANIFEST.json",
-   "files_hashed": 19,
-   "hash_mismatch": [],
-   "verifier": "verify_e392m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "10/10 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.35
-  },
-  {
-   "bundle": "e393m-quorum-ordered-memory-2026-11-26",
-   "omega_seal": "OMEGA-000000450",
-   "merkle_root_matches_seal": true,
-   "manifest": "E393M_MANIFEST.json",
-   "files_hashed": 21,
-   "hash_mismatch": [],
-   "verifier": "verify_e393m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "12/12 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.43
-  },
-  {
-   "bundle": "e393s-shared-memory-doctrine-2026-11-26",
-   "omega_seal": "OMEGA-000000449",
-   "merkle_root_matches_seal": true,
-   "manifest": "E393S_MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [],
-   "verifier": "verify_e393s_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "E393-S offline verification: 79/79 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.29
-  },
-  {
-   "bundle": "e394m-compaction-2026-11-26",
-   "omega_seal": "OMEGA-000000447",
-   "merkle_root_matches_seal": true,
-   "manifest": "E394-M_MANIFEST.json",
-   "files_hashed": 15,
-   "hash_mismatch": [],
-   "verifier": "verify_e394m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "21/21 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.22
-  },
-  {
-   "bundle": "e395m-selective-disclosure-2026-11-26",
-   "omega_seal": "OMEGA-000000453",
-   "merkle_root_matches_seal": true,
-   "manifest": "E395-M_MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [],
-   "verifier": "verify_e395m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "18/18 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.33
-  },
-  {
-   "bundle": "e396r-replicated-apply-2026-11-26",
-   "omega_seal": "OMEGA-000000454",
-   "merkle_root_matches_seal": true,
-   "manifest": "E396R_MANIFEST.json",
-   "files_hashed": 16,
-   "hash_mismatch": [],
-   "verifier": "verify_e396r_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "11/11 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.33
-  },
-  {
-   "bundle": "e397m-client-enforced-scope-2026-11-26",
-   "omega_seal": "OMEGA-000000459",
-   "merkle_root_matches_seal": true,
-   "manifest": "E397-M_MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [],
-   "verifier": "verify_e397m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "20/20 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.57
-  },
-  {
-   "bundle": "e397r-per-replica-proofs-2026-11-26",
-   "omega_seal": "OMEGA-000000458",
-   "merkle_root_matches_seal": true,
-   "manifest": "E397R_MANIFEST.json",
-   "files_hashed": 16,
-   "hash_mismatch": [],
-   "verifier": "verify_e397r_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "10/10 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.68
-  },
-  {
-   "bundle": "e398m-revocation-freshness-2026-11-26",
-   "omega_seal": "OMEGA-000000462",
-   "merkle_root_matches_seal": true,
-   "manifest": "E398-M_MANIFEST.json",
-   "files_hashed": 18,
-   "hash_mismatch": [],
-   "verifier": "verify_e398m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "21/21 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.13
-  },
-  {
-   "bundle": "e398q-qualifier-integrity-2026-11-26",
-   "omega_seal": "OMEGA-000000475",
-   "merkle_root_matches_seal": true,
-   "manifest": "E398Q_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e398q_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "E398-Q offline verification: 59/59 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.2
-  },
-  {
-   "bundle": "e399r-cross-host-proof-2026-11-26",
-   "omega_seal": "OMEGA-000000464",
-   "merkle_root_matches_seal": true,
-   "manifest": "E399R_MANIFEST.json",
-   "files_hashed": 16,
-   "hash_mismatch": [],
-   "verifier": "verify_e399r_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "8/8 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.46
-  },
-  {
-   "bundle": "e400c-public-credibility-2026-11-26",
-   "omega_seal": "OMEGA-000000467",
-   "merkle_root_matches_seal": true,
-   "manifest": null,
-   "files_hashed": 0,
-   "hash_mismatch": [],
-   "verifier": "verify_e400c_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "VERDICT CREDIBILITY_ATTESTED \u00b7 samples 3 \u00b7 surfaces 4"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.24
-  },
-  {
-   "bundle": "e400r-chained-epochs-2026-11-26",
-   "omega_seal": "OMEGA-000000466",
-   "merkle_root_matches_seal": true,
-   "manifest": "E400R_MANIFEST.json",
-   "files_hashed": 16,
-   "hash_mismatch": [],
-   "verifier": "verify_e400r_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "11/11 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.27
-  },
-  {
-   "bundle": "e401-epoch-key-continuity-2026-11-26",
-   "omega_seal": "OMEGA-000000469",
-   "merkle_root_matches_seal": true,
-   "manifest": "E401_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e401_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "259/259 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.23
-  },
-  {
-   "bundle": "e401m-grant-attenuation-2026-11-26",
-   "omega_seal": "OMEGA-000000473",
-   "merkle_root_matches_seal": true,
-   "manifest": "E401-M_MANIFEST.json",
-   "files_hashed": 18,
-   "hash_mismatch": [],
-   "verifier": "verify_e401m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "21/21 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
+   "bundle": "ccm-concurrent-claim-memory-2026-11-29",
+   "seal": "OMEGA-000000868",
+   "listing": "MANIFEST.json",
+   "files_verified": 69,
+   "verifier": "verify_ccm_offline.py",
+   "tail": "256/256 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
    "seconds": 1.16
   },
   {
-   "bundle": "e402c-identity-regeneration-2026-11-26",
-   "omega_seal": "OMEGA-000000474",
-   "merkle_root_matches_seal": true,
-   "manifest": null,
-   "files_hashed": 0,
-   "hash_mismatch": [],
-   "verifier": "verify_e402c_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "VERDICT IDENTITY_REGENERATION_STABLE \u00b7 cycles 3 \u00b7 old names 0"
+   "bundle": "clr-continual-governed-memory-2026-11-29",
+   "seal": "OMEGA-000000871",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_clr_offline.py",
+   "tail": "sqlite3.OperationalError: unable to open database file",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
    ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.34
+   "published_explanation": "its verifier recomputes from the vendor's private traffic database, so nobody outside can run it",
+   "seconds": 0.19
   },
   {
-   "bundle": "e402r-cross-host-epochs-2026-11-26",
-   "omega_seal": "OMEGA-000000472",
-   "merkle_root_matches_seal": true,
-   "manifest": "E402R_MANIFEST.json",
-   "files_hashed": 16,
-   "hash_mismatch": [],
-   "verifier": "verify_e402r_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "12/12 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.63
+   "bundle": "cust-customer-harness-2026-11-29",
+   "seal": "OMEGA-000000859",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_cust_offline.py",
+   "tail": "verdict CUSTOMER_HARNESS_VERIFIED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
   },
   {
-   "bundle": "e403m-governed-memory-rsi-2026-11-27",
-   "omega_seal": "OMEGA-000000553",
-   "merkle_root_matches_seal": true,
-   "manifest": "E403M_MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [],
-   "verifier": "verify_e403m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "34/34 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.44
+   "bundle": "e380m-shared-memory-2026-11-26",
+   "seal": "OMEGA-000000431",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_e380m_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
   },
   {
-   "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
-   "omega_seal": "OMEGA-000000555",
-   "merkle_root_matches_seal": true,
-   "manifest": "E404M_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e404m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "24/24 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.6
+   "bundle": "e381m-shared-memory-missions-2026-11-26",
+   "seal": "OMEGA-000000432",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e381m_offline.py",
+   "tail": "34/34 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.15
   },
   {
-   "bundle": "e405m-drift-breaks-champion-2026-11-27",
-   "omega_seal": "OMEGA-000000563",
-   "merkle_root_matches_seal": true,
-   "manifest": "E405M_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e405m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "25/25 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.31
+   "bundle": "e382-memory-equivocation-2026-11-26",
+   "seal": "OMEGA-000000435",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e382_offline.py",
+   "tail": "1450/1450 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.21
   },
   {
-   "bundle": "e405x-controlled-drift-2026-11-27",
-   "omega_seal": "OMEGA-000000566",
-   "merkle_root_matches_seal": true,
-   "manifest": "E405X_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e405x_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "25/25 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.71
+   "bundle": "e382f-federated-memory-2026-11-26",
+   "seal": "OMEGA-000000436",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e382f_offline.py",
+   "tail": "27/27 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
   },
   {
-   "bundle": "e405z-frozen-exploration-2026-11-27",
-   "omega_seal": "OMEGA-000000570",
-   "merkle_root_matches_seal": true,
-   "manifest": "E405Z_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
-   "verifier": "verify_e405z_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "25/25 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
+   "bundle": "e382m-writer-quorum-2026-11-26",
+   "seal": "OMEGA-000000433",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_e382m_offline.py",
+   "tail": "E382-M offline verification: 753/753 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.16
+  },
+  {
+   "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+   "seal": "OMEGA-000000438",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_e383_offline.py",
+   "tail": "22/22 PASS",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "e383m-durable-memory-2026-11-26",
+   "seal": "OMEGA-000000434",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_e383m_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "e384f-durable-federated-memory-2026-11-26",
+   "seal": "OMEGA-000000442",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e384f_offline.py",
+   "tail": "29/29 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "e384m-effect-intent-2026-11-26",
+   "seal": "OMEGA-000000439",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_e384m_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "e385-anchor-lag-window-2026-11-26",
+   "seal": "OMEGA-000000445",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e385_offline.py",
+   "tail": "858/858 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.18
+  },
+  {
+   "bundle": "e386f-cross-domain-conflict-2026-11-26",
+   "seal": "OMEGA-000000448",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e386f_offline.py",
+   "tail": "28/28 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "e387-anchor-quorum-2026-11-26",
+   "seal": "OMEGA-000000451",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e387_offline.py",
+   "tail": "2502/2502 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.18
+  },
+  {
+   "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+   "seal": "OMEGA-000000455",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e387f_offline.py",
+   "tail": "29/29 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "e388-quorum-frontier-2026-11-26",
+   "seal": "OMEGA-000000456",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e388_offline.py",
+   "tail": "5643/5643 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.16
+  },
+  {
+   "bundle": "e389-correlated-failures-2026-11-26",
+   "seal": "OMEGA-000000463",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e389_offline.py",
+   "tail": "3156/3156 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.19
+  },
+  {
+   "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+   "seal": "OMEGA-000000437",
+   "listing": "MANIFEST.json",
+   "files_verified": 17,
+   "verifier": "verify_e391m_offline.py",
+   "tail": "22/22 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.19
+  },
+  {
+   "bundle": "e392a-disagreement-audit-2026-11-26",
+   "seal": "OMEGA-000000440",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e392a_offline.py",
+   "tail": "E392-A offline verification: 986/986 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.22
+  },
+  {
+   "bundle": "e392m-two-host-memory-2026-11-26",
+   "seal": "OMEGA-000000443",
+   "listing": "MANIFEST.json",
+   "files_verified": 19,
+   "verifier": "verify_e392m_offline.py",
+   "tail": "10/10 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.17
+  },
+  {
+   "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+   "seal": "OMEGA-000000450",
+   "listing": "MANIFEST.json",
+   "files_verified": 21,
+   "verifier": "verify_e393m_offline.py",
+   "tail": "12/12 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.18
+  },
+  {
+   "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+   "seal": "OMEGA-000000449",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_e393s_offline.py",
+   "tail": "E393-S offline verification: 79/79 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "e394m-compaction-2026-11-26",
+   "seal": "OMEGA-000000447",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_e394m_offline.py",
+   "tail": "21/21 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "e395m-selective-disclosure-2026-11-26",
+   "seal": "OMEGA-000000453",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_e395m_offline.py",
+   "tail": "18/18 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.17
+  },
+  {
+   "bundle": "e396r-replicated-apply-2026-11-26",
+   "seal": "OMEGA-000000454",
+   "listing": "MANIFEST.json",
+   "files_verified": 16,
+   "verifier": "verify_e396r_offline.py",
+   "tail": "11/11 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.22
+  },
+  {
+   "bundle": "e397m-client-enforced-scope-2026-11-26",
+   "seal": "OMEGA-000000459",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_e397m_offline.py",
+   "tail": "20/20 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.26
+  },
+  {
+   "bundle": "e397r-per-replica-proofs-2026-11-26",
+   "seal": "OMEGA-000000458",
+   "listing": "MANIFEST.json",
+   "files_verified": 16,
+   "verifier": "verify_e397r_offline.py",
+   "tail": "10/10 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.17
+  },
+  {
+   "bundle": "e398m-revocation-freshness-2026-11-26",
+   "seal": "OMEGA-000000462",
+   "listing": "MANIFEST.json",
+   "files_verified": 18,
+   "verifier": "verify_e398m_offline.py",
+   "tail": "21/21 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.15
+  },
+  {
+   "bundle": "e398q-qualifier-integrity-2026-11-26",
+   "seal": "OMEGA-000000475",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e398q_offline.py",
+   "tail": "E398-Q offline verification: 59/59 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "e399r-cross-host-proof-2026-11-26",
+   "seal": "OMEGA-000000464",
+   "listing": "MANIFEST.json",
+   "files_verified": 16,
+   "verifier": "verify_e399r_offline.py",
+   "tail": "8/8 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.16
+  },
+  {
+   "bundle": "e400c-public-credibility-2026-11-26",
+   "seal": "OMEGA-000000467",
+   "listing": "MANIFEST.json",
+   "files_verified": 0,
+   "verifier": "verify_e400c_offline.py",
+   "tail": "VERDICT CREDIBILITY_ATTESTED \u00b7 samples 3 \u00b7 surfaces 4",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "e400r-chained-epochs-2026-11-26",
+   "seal": "OMEGA-000000466",
+   "listing": "MANIFEST.json",
+   "files_verified": 16,
+   "verifier": "verify_e400r_offline.py",
+   "tail": "11/11 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.16
+  },
+  {
+   "bundle": "e401-epoch-key-continuity-2026-11-26",
+   "seal": "OMEGA-000000469",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e401_offline.py",
+   "tail": "259/259 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "e401m-grant-attenuation-2026-11-26",
+   "seal": "OMEGA-000000473",
+   "listing": "MANIFEST.json",
+   "files_verified": 18,
+   "verifier": "verify_e401m_offline.py",
+   "tail": "21/21 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
    "seconds": 0.43
   },
   {
+   "bundle": "e402c-identity-regeneration-2026-11-26",
+   "seal": "OMEGA-000000474",
+   "listing": "MANIFEST.json",
+   "files_verified": 0,
+   "verifier": "verify_e402c_offline.py",
+   "tail": "VERDICT IDENTITY_REGENERATION_STABLE \u00b7 cycles 3 \u00b7 old names 0",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "e402r-cross-host-epochs-2026-11-26",
+   "seal": "OMEGA-000000472",
+   "listing": "MANIFEST.json",
+   "files_verified": 16,
+   "verifier": "verify_e402r_offline.py",
+   "tail": "12/12 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.17
+  },
+  {
+   "bundle": "e403m-governed-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000553",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_e403m_offline.py",
+   "tail": "34/34 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.23
+  },
+  {
+   "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+   "seal": "OMEGA-000000555",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e404m_offline.py",
+   "tail": "24/24 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.2
+  },
+  {
+   "bundle": "e405m-drift-breaks-champion-2026-11-27",
+   "seal": "OMEGA-000000563",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e405m_offline.py",
+   "tail": "25/25 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.18
+  },
+  {
+   "bundle": "e405x-controlled-drift-2026-11-27",
+   "seal": "OMEGA-000000566",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e405x_offline.py",
+   "tail": "25/25 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.18
+  },
+  {
+   "bundle": "e405z-frozen-exploration-2026-11-27",
+   "seal": "OMEGA-000000570",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e405z_offline.py",
+   "tail": "25/25 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.22
+  },
+  {
    "bundle": "e408r-shared-memory-rsi-2026-11-27",
-   "omega_seal": "OMEGA-000000554",
-   "merkle_root_matches_seal": true,
-   "manifest": "E408-R_MANIFEST.json",
-   "files_hashed": 24,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000554",
+   "listing": "MANIFEST.json",
+   "files_verified": 24,
    "verifier": "verify_e408r_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "21/21 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 2.6
+   "tail": "21/21 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.13
   },
   {
    "bundle": "e410m-shared-memory-rsi-2026-11-27",
-   "omega_seal": "OMEGA-000000558",
-   "merkle_root_matches_seal": true,
-   "manifest": "E410-M_MANIFEST.json",
-   "files_hashed": 25,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000558",
+   "listing": "MANIFEST.json",
+   "files_verified": 25,
    "verifier": "verify_e410m_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.0
+   "tail": "65/65 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 23.66
   },
   {
    "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
-   "omega_seal": "OMEGA-000000564",
-   "merkle_root_matches_seal": true,
-   "manifest": "E411-M_MANIFEST.json",
-   "files_hashed": 20,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000564",
+   "listing": "MANIFEST.json",
+   "files_verified": 20,
    "verifier": "verify_e411m_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.01
+   "tail": "65/65 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 21.74
   },
   {
    "bundle": "e412m-verified-memory-2026-11-27",
-   "omega_seal": "OMEGA-000000560",
-   "merkle_root_matches_seal": true,
-   "manifest": "E412-M_MANIFEST.json",
-   "files_hashed": 32,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000560",
+   "listing": "MANIFEST.json",
+   "files_verified": 32,
    "verifier": "verify_e412m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "34/34 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.79
+   "tail": "34/34 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.25
   },
   {
    "bundle": "e413m-verified-memory-2026-11-27",
-   "omega_seal": "OMEGA-000000571",
-   "merkle_root_matches_seal": true,
-   "manifest": "E413-M_MANIFEST.json",
-   "files_hashed": 30,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000571",
+   "listing": "MANIFEST.json",
+   "files_verified": 30,
    "verifier": "verify_e413m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "30/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.81
+   "tail": "30/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.31
   },
   {
    "bundle": "e414q-byzantine-tolerance-2026-11-27",
-   "omega_seal": "OMEGA-000000565",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 16,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000565",
+   "listing": "MANIFEST.json",
+   "files_verified": 16,
    "verifier": "verify_e414q_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "tail": "[ok] E414-Q verified: 14225/14225 checks",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 2.07
   },
   {
    "bundle": "e416r-code-rsi-crosshost-2026-11-27",
-   "omega_seal": "OMEGA-000000562",
-   "merkle_root_matches_seal": true,
-   "manifest": "E416-R_MANIFEST.json",
-   "files_hashed": 17,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000562",
+   "listing": "MANIFEST.json",
+   "files_verified": 17,
    "verifier": "verify_e416r_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "21/21 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 2.3
+   "tail": "21/21 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.94
   },
   {
    "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
-   "omega_seal": "OMEGA-000000559",
-   "merkle_root_matches_seal": true,
-   "manifest": "E417M_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000559",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
    "verifier": "verify_e417m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "26/26 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.74
+   "tail": "26/26 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.26
   },
   {
    "bundle": "e418m-partition-recovery-2026-11-27",
-   "omega_seal": "OMEGA-000000567",
-   "merkle_root_matches_seal": true,
-   "manifest": "E418M_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000567",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
    "verifier": "verify_e418m_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "26/26 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 1.06
+   "tail": "26/26 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.28
   },
   {
    "bundle": "fmr-federated-memory-2026-11-27",
-   "omega_seal": "OMEGA-000000709",
-   "merkle_root_matches_seal": true,
-   "manifest": "FMR_MANIFEST.json",
-   "files_hashed": 12,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000709",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
    "verifier": "verify_fmr_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.01
+   "tail": "69/69 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 12.38
   },
   {
    "bundle": "gmr-governed-mission-receipt-2026-11-28",
-   "omega_seal": "OMEGA-000000725",
-   "merkle_root_matches_seal": true,
-   "manifest": "GMR_MANIFEST.json",
-   "files_hashed": 15,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000725",
+   "listing": "GMR_MANIFEST.json",
+   "files_verified": 15,
    "verifier": "verify_gmr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "41/41 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 1.48
+   "tail": "41/41 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.65
   },
   {
    "bundle": "mlr-two-party-ledger-2026-11-28",
-   "omega_seal": "OMEGA-000000768",
-   "merkle_root_matches_seal": true,
-   "manifest": "MLR_MANIFEST.json",
-   "files_hashed": 15,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000768",
+   "listing": "MLR_MANIFEST.json",
+   "files_verified": 15,
    "verifier": "verify_mlr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "31/31 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.35
+   "tail": "31/31 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.28
   },
   {
    "bundle": "mvc-customer-verifier-2026-11-28",
-   "omega_seal": "OMEGA-000000772",
-   "merkle_root_matches_seal": true,
-   "manifest": "MVC_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000772",
+   "listing": "MVC_MANIFEST.json",
+   "files_verified": 13,
    "verifier": "verify_mvc_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "18/18 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 1.29
+   "tail": "18/18 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.89
   },
   {
    "bundle": "omr-operational-mission-receipt-2026-11-28",
-   "omega_seal": "OMEGA-000000766",
-   "merkle_root_matches_seal": true,
-   "manifest": "OMR_MANIFEST.json",
-   "files_hashed": 15,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000766",
+   "listing": "OMR_MANIFEST.json",
+   "files_verified": 15,
    "verifier": "verify_omr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "49/49 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 1.02
+   "tail": "49/49 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.36
   },
   {
    "bundle": "real-governed-workload-2026-11-29",
-   "omega_seal": "OMEGA-000000855",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000855",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
    "verifier": "verify_real_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "verdict REAL_WORKLOAD_VERIFIED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.38
+   "tail": "verdict REAL_WORKLOAD_VERIFIED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
   },
   {
    "bundle": "real-memory-multi-agent-2026-11-29",
-   "omega_seal": "OMEGA-000000865",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 6,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000865",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
    "verifier": "verify_rma_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.01
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 4.61
   },
   {
    "bundle": "real-precision-repair-2026-11-29",
-   "omega_seal": "OMEGA-000000863",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000863",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
    "verifier": "verify_rsp_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
+   "tail": "KeyError: '35e858cd58ae6470044cbf6f45d88ffda7d772a28502c6ab0d3868ee17c8bee2'",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
    ],
-   "pass": true,
-   "missing": [],
-   "seconds": 2.3
+   "published_explanation": "its verifier re-reads private key files that are never published, so nobody outside can run it fully",
+   "seconds": 1.33
   },
   {
    "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
-   "omega_seal": "OMEGA-000000854",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000854",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
    "verifier": "verify_real_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.0
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.6
   },
   {
    "bundle": "rmj-revocation-monotone-2026-11-28",
-   "omega_seal": "OMEGA-000000771",
-   "merkle_root_matches_seal": true,
-   "manifest": "RMJ_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000771",
+   "listing": "RMJ_MANIFEST.json",
+   "files_verified": 13,
    "verifier": "verify_rmj_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "PASS 209/209 checks"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 1.27
+   "tail": "PASS 209/209 checks",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.33
   },
   {
    "bundle": "rwm-real-workload-2026-11-29",
-   "omega_seal": "OMEGA-000000862",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 15,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000862",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
    "verifier": "verify_rwm_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.02
+   "tail": "45/45 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 4.48
   },
   {
    "bundle": "tsm-tombstone-merge-2026-11-28",
-   "omega_seal": "OMEGA-000000764",
-   "merkle_root_matches_seal": true,
-   "manifest": "TSM_MANIFEST.json",
-   "files_hashed": 13,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000764",
+   "listing": "TSM_MANIFEST.json",
+   "files_verified": 13,
    "verifier": "verify_tsm_offline.py",
-   "verifier_ok": "skipped (quick mode)",
-   "pass": true,
-   "missing": [],
-   "seconds": 0.01
+   "tail": "PASS 224/224 checks",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 2.91
   }
  ]
 }
